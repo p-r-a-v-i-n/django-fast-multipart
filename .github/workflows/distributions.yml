@@ -28,7 +28,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  MATURIN_VERSION: "v1.16.0"
+  MATURIN_VERSION: "v1.17.3"
   UV_VERSION: "0.14.0"
 
 jobs:
